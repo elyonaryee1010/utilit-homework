@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+  <title>html</title>
+  <link href="style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</head>
+
+<body>
+  <!-- BOOTSTRAP-UTILITIES-2 -->
+  <!-- ACTIVITY-1 -->
+
+    <!-- BOOTSTRAP-UTILITIES -1-->
+     <H1> Homework 35569798467857364283426864388264826342783628367</h1>
+        <div class="jumbotron jumbotron-fluid">
+            <div>
+                <h2 style="color:orange">JBTOON</h2>
+                <p>jjjjjjj</p>
+            </div>
+        </div>
+        <div>
+            <h2>yyyyy</h2>
+            <input type="SUBMIT" alt="submit">
+            <button type="button" class="btn btn-primary">Primary</button>
+            <button type="button" class="btn btn-danger">DANGER</button>
+            </div>
+            <h1> ggggggg</h1>
+            <div>
+            <span class="badges badge-primary">Notifications</span>
+            <span class="badges badge-danger"> Danger: hacker alert</span>
+            </div>
+           <h1>ACTIVITY-3</h1>
+     <div >
+        <div class="progress"> 
+            <div class="progress-bar" style="width:60%">70% download complete</div>
+        </div>
+     </div>
+            
+            
